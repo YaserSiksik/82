@@ -69,7 +69,7 @@ Today's AI hands you a piece of the job and leaves you the rest. You write the p
 - **More pro tools in the Studio.** Magnetic lasso, fixed ratio, single row and single column marquees, vertical type, Shadows and Highlights recovery, patch and content-aware move, mixer and scatter brushes, looks from .cube, .3dl and .look files, gradient mesh, envelope distort, a perspective grid, Lab and CMYK, PDF pages as editable vectors, and a measure tool.
 - **Nano Banana 3 in the Studio, made exact.** Cut out with Nano Banana 3 keeps the picture's own colours on the subject and takes out the colour behind its soft edge, so no halo is left, with the price shown first. Split into layers puts each thing in the picture on its own layer over a clean background. Relight a picture from its own depth, from the left, the right or above, free and on your Mac.
 - **Selection you can fix in one click.** After any selection a Fix row offers Add part, Take out, Brush, Hair and Red view; adding or taking out a part changes only that part and never cuts holes in the rest.
-- **Lighter screens.** Fewer presses everywhere: a calmer top bar, five actions under each reply, and menus that show only when there is something in them.
+- **Lighter screens.** Fewer presses everywhere: a calmer top bar, four buttons under each reply, and menus that show only when there is something in them.
 - **Set up in about seven presses.** One guided setup from A to Z, with a good default at every step. It opens only on a true first run.
 
 ## A whole agency, in one window.
