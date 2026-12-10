@@ -74,6 +74,8 @@ Today's AI hands you a piece of the job and leaves you the rest. You write the p
 
 Sixty people in twelve departments, and ten critics who only say what will fail. Give them a brief, see the cost, and say yes. You take the corner office.
 
+The office is drawn and alive. Every department has a desk for every person, lit while they work; the boardroom fills when you call a meeting; and in Office life people cut fruit at the kitchen counter, play a match on the console, pull a book off the shelf and draw on the flip chart, with Gaia, the office Rottweiler, between the rooms.
+
 The agency desk keeps a rate card, billable time, retainers, quotes and invoices with tax, and shows the profit of every project and client. A reply to a client leaves only after you approve its exact words.
 
 <p align="center"><img src="screen-the-team.jpg" alt="The Team inside 82" width="100%"></p>
@@ -90,11 +92,11 @@ Tests bundled inside 82, run on the published build. The weakest score is publis
 | Spend gate | 22 / 22 |
 | Latency | 6 / 6 |
 
-The weakest score: Apple's free on-device model alone heard 3 of 4 test phrases exactly and solved 0 of 7 coding tasks on this build. 82 Code offline, with Qwen2.5 Coder 14B on this Mac, solved 4 of 7.
+The weakest score: Apple's free on-device model alone heard 3 of 4 test phrases exactly and solved 0 of 7 coding tasks on this build.
 
-Build `20261209034742` · v0.2.0 · 495 release checks passed · measured 9 December 2026. Every test and every score: **[meet82.com/proof](https://meet82.com/proof)**
+Build `20261210070357` · v0.2.0 · 496 release checks passed · measured 10 December 2026. Every test and every score: **[meet82.com/proof](https://meet82.com/proof)**
 
-<p align="center"><img src="screen-proof.jpg" alt="Proof inside 82, build 20261209034742, with 82 Meaning 2 installed" width="100%"></p>
+<p align="center"><img src="screen-proof.jpg" alt="Proof inside 82, build 20261210070357, with 82 Meaning 2 installed" width="100%"></p>
 
 ## Yours, on your Mac.
 
