@@ -116,7 +116,7 @@ You won't find code or an app in this repository. 82 opens to a small circle at 
 
 ⭐ Star this repo to keep 82 on your radar.
 
-Apple silicon (M1 or later) · macOS 14 or later · 1.5 GB
+Apple silicon (M1 or later) · macOS 14 or later · 1.7 GB
 
 <p align="center"><img src="screen-home.jpg" alt="Home inside 82" width="100%"></p>
 
