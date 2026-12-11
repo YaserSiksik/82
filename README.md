@@ -65,7 +65,7 @@ Today's AI hands you a piece of the job and leaves you the rest. You write the p
 - **82 Code, offline.** When the internet drops, 82 Code carries on with the coding model on your Mac, free, and switches back at a safe point.
 - **Find and fix security holes.** One press checks the whole project on your Mac, free: keys in every file and in the Git history, secrets files Git keeps, common web-security mistakes, packages with known holes, licences and the tests. Fix closes them, free where it can and with the agent for the rest, then checks again; if the tests break, every file it changed is put back.
 - **Your own server.** Connect a GPU server at RunPod, Verda or Hyperstack with your own key. The best open video and image models run on your own GPU, the live hourly price shows first, the server turns itself off when idle, and nothing new starts past your limit. Use it from chat, the Studio, The Team and your agents.
-- **Inside your pro apps.** About 200 checked operations across Photoshop, Illustrator, Premiere Pro, Media Encoder, Acrobat, Word, Excel, PowerPoint and Outlook, each read back before the next step. Office saves and PDF exports land where you asked with no folder prompt, and an email is only ever a draft.
+- **Inside your pro apps.** About 200 ready, checked operations across Photoshop, Illustrator, Premiere Pro, Media Encoder, Acrobat, Word, Excel, PowerPoint and Outlook, each read back before the next step. Beyond them, 82 writes and runs its own script inside the Adobe apps, and uses each Office app's own scripting, menus and buttons. Office saves and PDF exports land where you asked with no folder prompt, and an email is only ever a draft.
 - **More pro tools in the Studio.** Magnetic lasso, fixed ratio, single row and single column marquees, vertical type, Shadows and Highlights recovery, patch and content-aware move, mixer and scatter brushes, looks from .cube, .3dl and .look files, gradient mesh, envelope distort, a perspective grid, Lab and CMYK, PDF pages as editable vectors, and a measure tool.
 - **Nano Banana 3 in the Studio, made exact.** Cut out with Nano Banana 3 keeps the picture's own colours on the subject and takes out the colour behind its soft edge, so no halo is left, with the price shown first. Split into layers puts each thing in the picture on its own layer over a clean background. Relight a picture from its own depth, from the left, the right or above, free and on your Mac.
 - **Selection you can fix in one click.** After any selection a Fix row offers Add part, Take out, Brush, Hair and Red view; adding or taking out a part changes only that part and never cuts holes in the rest.
@@ -96,9 +96,9 @@ Tests bundled inside 82, run on the published build. The weakest score is publis
 
 The weakest score: Apple's free on-device model alone heard 3 of 4 test phrases exactly and solved 0 of 7 coding tasks on this build.
 
-Build `20261210203245` · v0.2.0 · 498 release checks passed · measured 10 December 2026. Every test and every score: **[meet82.com/proof](https://meet82.com/proof)**
+Build `20261211050522` · v0.2.0 · 494 release checks passed · measured 11 December 2026. Every test and every score: **[meet82.com/proof](https://meet82.com/proof)**
 
-<p align="center"><img src="screen-proof.jpg" alt="Proof inside 82, build 20261210203245, with 82 Meaning 2 installed" width="100%"></p>
+<p align="center"><img src="screen-proof.jpg" alt="Proof inside 82, build 20261211050522, with 82 Meaning 2 installed" width="100%"></p>
 
 ## Yours, on your Mac.
 
