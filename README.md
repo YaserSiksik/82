@@ -59,6 +59,10 @@ Today's AI hands you a piece of the job and leaves you the rest. You write the p
 - **Leak watch.** Your email addresses are checked against known leaks. The passwords in your Vault are checked without leaving the Mac: only the first five characters of a scrambled copy are sent. Each find comes with the page to change it.
 - **Risky links.** Off until you turn it on. A link in 82's browser or in mail it reads is checked for look-alike brands, hidden addresses and short links; a risky one waits for your yes.
 - **Programs.** Ask for a program by name. 82 fetches it from its official source, checks its checksum, signature and contents, gives it a safety score and asks before anything risky. It installs it in its own folder, connects it, tests it, and keeps one list to update or remove each one.
+- **Intel.** A new page for reports on any market or country from official sources: governments, central banks, statistics offices, international bodies and company filings. Pages are read as plain text only, files are opened in a locked lab with no internet and then deleted, and every figure shows its source, its date and how sure 82 is. Collecting is free; the report is written after its price card and your yes.
+- **Trace.** Paste news, a message or an email, or drop a picture, a sound, a video or any file, and 82 shows where it came from, the oldest copy first, and how sure it is. Free, and files never leave the Mac.
+- **82 on Tor.** One press puts a site from Sites & Apps on its own onion address, served from your Mac. People can chat Mac to Mac through Tor too, and your phone can reach 82 from anywhere through Tor with a code that renews every week; anything that sends, pays or deletes waits for your OK on the Mac.
+- **Sharper SVG.** Vectorize in Looks traces with vtracer, free and open source, and keeps the words as live text you can edit. On test pictures the SVG came out closer to the original than before.
 - **The Team on Autopilot.** One brief, one client, one budget cap, one press. The Team plans, researches, makes, finishes and packs the whole job inside the cap, ends it with a CEO report, and sends or publishes nothing. Stop, hold or reschedule from the job card, the chat or the menu bar, and 3D shots are rendered in the free 3D suite on your Mac.
 - **People, Mac to Mac.** Chat with anyone who has 82, end to end encrypted. Same network, the Macs talk directly; elsewhere sealed messages wait in a mailbox that cannot read them.
 - **Every file, previewed, and 3D.** Pictures, clips, PDFs, decks, documents, code and 3D models open in place. 82's own 3D viewer, and the free 3D suite on your Mac driven from chat.
@@ -96,7 +100,7 @@ Tests bundled inside 82, run on the published build. The weakest score is publis
 
 The weakest score: Apple's free on-device model alone heard 3 of 4 test phrases exactly and solved 0 of 7 coding tasks on this build.
 
-Build `20261211050522` · v0.2.0 · 494 release checks passed · measured 11 December 2026. Every test and every score: **[meet82.com/proof](https://meet82.com/proof)**
+Build `20261211202845` · v0.2.0 · 494 release checks passed · measured 11 December 2026. Every test and every score: **[meet82.com/proof](https://meet82.com/proof)**
 
 <p align="center"><img src="screen-proof.jpg" alt="Proof inside 82, build 20261211050522, with 82 Meaning 2 installed" width="100%"></p>
 
